@@ -1,0 +1,49 @@
+
+.container{
+    border: 2px solid black;
+    height: 420px;
+    width: 600px;
+    display: inline-block;  
+    margin:10px;
+    position: relative;
+}
+.div1{
+  height: 150px;
+    width: 150px;
+    background:red;
+    display: inline-block; 
+    margin:20px;
+    border: 2px solid black;
+   
+}
+
+.div2{
+    height: 150px;
+    width: 150px;
+    background:blue;
+    display: inline-block; 
+    margin:20px;
+    border: 2px solid black;
+   
+}
+.div3{
+    background:green;
+    height: 150px;
+    width: 150px;
+    display: inline-block; 
+    margin:20px;
+    border: 2px solid black;
+    position: sticky;
+    top: 0px;
+}
+
+.whats{
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+    background: green;
+    color:white;
+    text-align: center;
+position: fixed;
+left: 1580px;
+}

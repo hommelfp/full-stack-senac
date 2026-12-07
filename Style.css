@@ -1,0 +1,213 @@
+
+       *{
+        margin: 0px;
+
+
+       }
+        
+        .card {
+    margin-left: 200px;
+    height: 450px;
+    width: 250px;
+    display: inline-block;
+
+}
+
+img {
+    width: 100%;
+    border-radius: 12px 12px 0px 0px;
+
+}
+
+.conteudo {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 15px;
+    background: rgb(203, 208, 214);
+    border: 3px solid rgb(203, 208, 214);
+    border-radius: 0px 0px 12px 12px;
+}
+
+.conteudo h1 {
+    text-align: center;
+    font-size: 20px;
+}
+
+.conteudo p {
+    color: rgb(242, 238, 238);
+}
+
+.preco {
+    text-align: center;
+    font-size: 15px;
+    font-weight: 800;
+    color: black;
+    padding-bottom: 15px;
+}
+
+.botao {
+    background: orange;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 12px;
+    margin-left: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background: orangered;
+    padding: 12px;
+}
+
+.menu {
+    background: rgb(24, 24, 148);
+    height: 40px;
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+
+    
+
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 40px;
+    padding-top: 30px;
+    font-size: 20px;
+    margin-left: 100px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+   
+}
+   .menu a:hover {
+        border-bottom: px solid red;
+        background: rgb(34, 34, 110);
+
+}    
+        
+        
+        /* Aulas Anteriores
+        
+        .Minhafoto{
+
+        border: groove 2px white;
+        border-radius:55%;
+
+        }
+        
+        body{
+
+        background-color:white;
+        height:500px;
+        width:500px;
+        border: solid 2px black;
+        border-radius:15%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        font-family: 'Times New Roman', Arial, Helvetica, sans-serif;
+        
+        }
+
+        section{
+
+        background-color:cyan;
+        height:500px;
+        width:500px;
+        border: solid 2px black;
+        border-radius:15%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        
+        font-family: 'Times New Roman', Arial, Helvetica, sans-serif;
+        
+        }
+
+
+        h1{
+     
+        border: groove 2px white;
+        border-radius:15%;
+        color:white;
+        background-color: black;
+      
+        }
+        
+        /*p{
+        color:aquamarine; 
+        font-size:20px;
+        font-family: 'Times New Roman', Arial, Helvetica, sans-serif;
+        }
+
+        h1{
+        text-align: center;
+        border: groove 2px white;
+        border-radius:15%;
+        color:white;
+        background-color: black;
+        }
+
+        body{
+
+        /*background-image: url('../Imagens/background.jpg');
+        height:100px;
+        background-size: cover;
+        background-repeat: no-repeat;
+       
+        
+        }
+        .select_example{
+        color:black; 
+        font-size:30px;
+        margin-left:30px;
+        
+        }
+
+        #teste1{
+
+        color:red; 
+        font-size:24px;
+        margin:50px 30px 20px 40px;
+        }
+        
+        #teste2{
+
+        color:black; 
+        font-size:20px;
+        margin-top:50px;
+        margin-left:30px;
+        margin-right:30px;
+        margin-bottom:50px;
+        }
+        
+         #teste3{
+
+        color:black; 
+        font-size:20px;
+        margin:50px;
+        }
+        .Background_ex{
+        color:black; 
+        font-size:20px;
+        background-color: darkorange;
+        background-position:left;
+        margin-bottom:50px;
+       }
+       .botao{
+        text-align: center;
+        border:  2px solid black;
+        border-radius:8%;
+        color:white;
+        background-color: red;
+        margin: 45%;
+        padding: 15px;
+        text-decoration:none;
+       }
+        .botao:hover
+        {
+        background-color:green;
+        }
+       /*
+      

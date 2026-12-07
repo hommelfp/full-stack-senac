@@ -1,0 +1,113 @@
+
+* {
+    margin: 0;
+}
+
+.dropdown{
+  
+position: relative;
+}
+.dropdown-content{
+display:none;
+position: absolute;
+top: 100%;
+left: 0;
+background-color: tomato;
+width: 160px;
+box-shadow: 0px 8px 16px, grey;
+opacity: 0;
+transition: opacity 0.3s ease;
+overflow: hidden;
+}
+.dropdown:hover .dropdown-content{
+
+   display: block;
+   opacity:1;
+}
+.dropdown-content a{
+
+display:block;
+color: white;
+font-size: 15px;
+text-decoration: none;
+padding:15px;
+}
+
+ul{
+list-style:none;
+padding:10px;
+
+}
+ul a{
+
+   
+text-decoration: none;
+color: white;
+font-size: large;
+
+}
+.menu li{
+display:inline-block;
+padding: 5px;
+
+}
+
+
+.menu{
+background: tomato;
+width:100%;
+height:60px;
+}
+
+.a1:hover{background: green;}
+.a2:hover{background: green;}
+.a3:hover{background: green;}
+.a4:hover{background: green;}
+.a5:hover{background: green;}
+.a6:hover{background: green;}
+.a7:hover{background: green;}
+
+
+
+
+
+.bloco1{
+margin:150px;
+   width: 500px;
+   height: 355px; 
+   background: red;
+   overflow: scroll;
+}
+
+img {
+height:300px;
+float: left;
+margin-right: 10px;
+margin-top: 5px;
+margin-left:5px;
+opacity:0.9;
+}
+.b1{
+  width:100%;
+height:150px;
+background: orange;
+opacity:0.7;
+}
+.b2{
+  width:100%;
+height:150px;
+background: orange;
+opacity:0.5;
+}
+.b3{
+  width:100%;
+height:150px;
+background: orange;
+opacity:0.3;
+}
+.b4{
+  width:100%;
+height:150px;
+background: orange;
+opacity:0;
+}

@@ -1,0 +1,152 @@
+*{
+    margin: 0px;
+}
+h1 {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-size: 10 px;
+}
+.menu{
+    background: blue;
+    text-align: right;
+    padding: 1%;
+    height: 30px;
+    font-size: 20px;
+    margin:30px;
+}
+
+.menu a{
+    color: white;
+    padding: 3%;
+    text-decoration: none;
+}
+
+.conteudo{
+    background: rgb(76, 164, 192);
+    border-radius: 0px 0px 12px 12px;
+    height: 150px;
+    padding: 5px;
+}
+.conteudo p{
+    padding-bottom: 15px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
+
+img {
+    width: 100%;
+    height: 200px;
+    border-radius: 12px 12px 0px 0px;
+
+}
+.card {
+    margin-top: 20px;
+    margin-left: 200px;
+    height: 420px;
+    width: 250px;
+    display: inline-block;  
+    
+}
+.card1 {
+    background: red;
+    text-decoration: none;
+    padding: 5px;
+    border-radius: 12px;
+    color: white;
+    display: inline-block;
+    position: absolute;
+    top: 150px;
+    left: 1250px;
+}
+.card2 {
+    background: red;
+    text-decoration: none;
+    padding: 5px;
+    border-radius: 12px;
+    color: white;
+    display: inline-block;
+    position: absolute;
+    top: 150px;
+    left: 320px;
+}
+.botao {
+    display: inline-block;
+    background: red;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 100px;
+    color: white;
+    font-weight: bold;
+    margin-left: 40px;
+    margin-top: 0px;
+}
+
+.botao:hover {
+    background: green;
+    padding: 12px;
+}
+.preco{
+    text-align: center;
+    color: white;
+    font-size: 10 px;
+    font-weight: bold;
+    font-weight: 800;   
+}
+/*
+.menu {
+    height: 20px;
+    display: inline-block;
+    width: 100%;
+    margin: 15px;
+    padding: 20px;
+    background: orange;
+}
+h1 {
+    text-align: center;
+    border: groove 2px white;
+    border-radius: 10%;
+    color: white;
+    background-color: rgb(18, 0, 156);
+}
+*/
+
+
+/*
+
+.preco {
+    text-align: center;
+    font-size: 15px;
+    font-weight: 800;
+    color: black;
+    padding-bottom: 15px;
+}
+
+.botao {
+    background: orange;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 12px;
+    margin-left: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 40px;
+    padding-top: 30px;
+    font-size: 20px;
+    margin-left: 100px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+
+}
+
+.menu a:hover {
+    border-bottom: px solid red;
+    background: rgb(34, 34, 110);
+
+}
+    */

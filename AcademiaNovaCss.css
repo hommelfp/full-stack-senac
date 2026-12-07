@@ -1,0 +1,154 @@
+
+* {
+    margin: 0;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0b4f9c;
+    color: white;
+    padding: 1rem 2rem;
+}
+
+.logo a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 2rem;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.5rem;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #1cc465;
+}
+
+body{
+
+    background: rgb(161, 250, 255);
+}
+
+.banner{
+font-family: Arial, Helvetica, sans-serif;
+    padding: 15px;
+    background: rgb(122, 182, 255);
+    border: 3px solid rgb(203, 208, 214);
+    border-radius: 0px 0px 12px 12px;
+
+}
+
+
+.card1 {
+    background: red;
+    text-align: center;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding-top: 18px;
+    border-radius: 12px;
+    color: white;
+    display: inline-block;
+    position: absolute;
+    top: 70px;
+    left: 600px;
+    height: 50px;
+    width: 120px;
+    margin-top: 6PX;
+}
+
+
+.conteudo {
+    background: rgb(209, 249, 252);
+    border-radius: 0px 0px 12px 12px;
+    width: 250px;
+    height: 200px;
+    text-align: center;
+    margin: 0px;
+    margin-left:0px;
+}
+
+.conteudo p {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    margin: 10px;
+    
+}
+
+.conteudo h3 {
+padding-top: 8px;
+    padding-bottom: 5px;
+    text-align: center;
+
+}
+
+.imagem  img{
+    width: 100%;
+    height: 200px;
+    border-radius: 12px 12px 0px 0px;
+    display: inline-block;
+}
+
+.card {
+    margin-top: 20px;
+    margin-left: 230px;
+    height: 420px;
+    width: 250px;
+    display: inline-block;
+
+}
+
+.botao {
+    display: inline-block;
+    background: rgb(248, 3, 3);
+    text-decoration: none;
+    border-radius: 100px;
+    color: white;
+    font-weight: bold;
+    margin: 10px;
+    padding: 10px;
+}
+
+.botao:hover {
+    background: rgb(55, 138, 0);
+    padding: 12px;
+}
+
+.preco {
+    text-align: center;
+    color: rgb(1, 1, 1);
+    font-size: 20 px;
+    font-weight: 800;
+    padding:5px;
+}
+
+
+.whats{
+    background-image: url(whats.jpg);
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+    background: green;
+    color:white;
+    text-align: center;
+    text-decoration: none;
+    position: fixed;
+    left: 1550px;
+    bottom: 100px;
+    z-index: 1;
+}
